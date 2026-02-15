@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>v9 Shoes - Inspired by Nike</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #fff; }
+        header { background: #000; color: #fff; padding: 20px; text-align: center; }
+        .hero { background: url('hero-shoe.jpg') no-repeat center/cover; height: 500px; display: flex; align-items: center; justify-content: center; color: #fff; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+        .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 20px; }
+        .product { border: 1px solid #ddd; padding: 10px; text-align: center; }
+        footer { background: #000; color: #fff; text-align: center; padding: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>v9 Shoes</h1>
+        <nav><a href="#products">Shop</a> | <a href="#about">About</a></nav>
+    </header>
+    <section class="hero">
+        <h2>Step Into the Future with v9</h2>
+        <button>Shop Now</button>
+    </section>
+    <section id="products" class="products">
+        <div class="product">
+            <img src="shoe1.jpg" alt="v9 Runner" width="200">
+            <h3>v9 Runner</h3>
+            <p>$120</p>
+            <button>Add to Cart</button>
+        </div>
+        <!-- Add more products -->
+    </section>
+    <footer>&copy; 2023 v9 Shoes. All rights reserved.</footer>
+    <script>
+        // Simple JS for interactivity, e.g., cart alert
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', () => alert('Added to cart!'));
+        });
+    </script>
+</body>
+</html>
